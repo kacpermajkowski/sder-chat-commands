@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+
+# NeoForge / Minecraft run & logs
+run/
+logs/
+*.log
+*.hprof
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
